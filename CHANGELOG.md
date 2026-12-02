@@ -4,6 +4,9 @@ Todas las versiones notables de este proyecto se documentarán en este archivo.
 
 El formato está basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.0.0/) y este proyecto se adhiere a [Semantic Versioning](https://semver.org/lang/es/) (MAYOR.MENOR.PARCHE).
 
+> [!WARNING]
+> **Estado del proyecto (2026-12-02):** Proyecto abandonado y descontinuado definitivamente. La versión `v2.0.3` es la última publicación oficial y no habrá más desarrollo ni mantenimiento.
+
 ---
 
 ## [2.0.3 - Reorganización Rust] - 2026-12-02

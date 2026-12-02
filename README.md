@@ -1,5 +1,8 @@
 # Phantom OS
 
+> [!WARNING]
+> **Proyecto abandonado / Sin mantenimiento (2026-12-02):** Este proyecto ha sido descontinuado de forma definitiva y no recibirá nuevas actualizaciones, correcciones ni soporte. El código fuente y el release final (`v2.0.3`) permanecen publicados tal cual como archivo histórico bajo la [Licencia MIT](LICENSE).
+
 **Phantom OS v2.0.3** es una suite nativa de utilidades para MU Online escrita íntegramente en **Rust** (`x86_64-pc-windows-msvc`), enfocada en **rendimiento, estabilidad y sigilo (Stealth)**. Compila en un único binario independiente de ~4 MB sin dependencias ni runtimes externos, combinando acceso directo a memoria vía NT Native API, simulación de entrada por hardware (`SendInput`) y camuflaje integral de ventana y bandeja del sistema.
 
 ---
