@@ -1,0 +1,23 @@
+[package]
+name = "phantom-app"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+phantom-core = { path = "../phantom-core" }
+eframe = "0.29"
+tray-icon = "0.19"
+image = { version = "0.25", default-features = false, features = ["ico"] }
+crossbeam-channel = "0.5"
+raw-window-handle = "0.6"
+
+[dependencies.windows]
+version = "0.58"
+features = [
+    "Win32_Foundation",
+    "Win32_UI_WindowsAndMessaging",
+]
+
+[build-dependencies]
+winresource = "0.1"

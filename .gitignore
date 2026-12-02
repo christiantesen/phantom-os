@@ -1,0 +1,18 @@
+# Rust build & release artifacts
+target/
+dist/
+*.pdb
+
+# Runtime logs
+phantom_zoom.log
+*.log
+
+# IDEs & Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,8 @@
+[package]
+name = "phantom-keygen"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+phantom-core = { path = "../phantom-core" }
